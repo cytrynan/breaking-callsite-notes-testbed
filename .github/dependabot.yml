@@ -1,0 +1,10 @@
+# Test fixture: ask Dependabot for one npm update, so that it opens a major-update pull request.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: daily
+    allow:
+      - dependency-name: react-router-dom
+    open-pull-requests-limit: 1

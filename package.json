@@ -1,0 +1,11 @@
+{
+  "name": "breaking-callsite-notes-testbed",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Test bed for the Breaking Callsite Notes GitHub App. It pins an old major version on purpose.",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^5.2.1"
+  }
+}
